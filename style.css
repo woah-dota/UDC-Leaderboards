@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #0c0f10; color: #ccc; font: 14px Arial, Helvetica, sans-serif; }
+main { max-width: 940px; min-height: 100vh; margin: 0 auto; padding: 48px 12px; background: #232425; border: 2px solid #151515; }
+nav { text-align: center; font-size: 22px; color: #fff; text-decoration: underline; }
+.info { margin: 20px 0; text-align: center; color: #777; font-size: 12px; }
+.info p { margin: 3px 0; }
+table { width: 100%; max-width: 464px; margin: 0 auto; border-collapse: collapse; }
+th, td { border: 1px solid #3c3c3c; padding: 4px 9px; }
+th { background: #000; color: #fff; text-align: left; }
+th:first-child, td:first-child { width: 64px; text-align: center; }
+td { background: #1d1d1d; }
+tr:nth-child(even) td { background: #222; }
+td:last-child { font-weight: bold; }
+.tag { float: right; color: #999; font-size: 12px; }
+
+/* Gold and fire theme */
+body { background: linear-gradient(rgba(8,7,9,.55), rgba(8,7,9,.95) 70%), url("background.png") center top / cover fixed #08070a; }
+main { background: rgba(14,12,12,.86); border-color: #7a3413; box-shadow: 0 0 50px rgba(217,74,18,.3); padding-top: 16px; }
+.logo { display: block; width: 100%; max-width: 360px; margin: 0 auto; mix-blend-mode: screen; }
+h1 { margin: 0 0 6px; text-align: center; font: 800 46px Georgia, serif; color: #f3cf7a; text-shadow: 0 0 22px #d94a12; }
+nav { font-size: 18px; }
+.buttons { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+button { padding: 11px 22px; font: bold 15px Arial, sans-serif; color: #fff; background: linear-gradient(#e0631f, #8f2a08); border: 1px solid #f3a15a; border-radius: 4px; cursor: pointer; }
+button:hover { box-shadow: 0 0 16px #e0631f; }
+button:active { transform: scale(.95); }
+button:disabled { opacity: .5; cursor: wait; }
+#teams { display: flex; gap: 10px; max-width: 464px; margin: 0 auto; text-align: center; }
+#teams > div { flex: 1; margin-bottom: 18px; border: 1px solid; animation: pop .35s; }
+#teams h2 { margin: 8px; font-size: 18px; }
+#teams p { margin: 6px; font-weight: bold; }
+.radiant { border-color: #5fae45 !important; } .radiant h2 { color: #8fdc72; }
+.dire { border-color: #c23a2b !important; } .dire h2 { color: #ff7566; }
+tr:nth-child(-n+4) td:first-child { color: #f3cf7a; font-weight: bold; }
+tr:nth-child(2) td { background: #3a2a10; }
+@keyframes pop { from { transform: scale(.8); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }

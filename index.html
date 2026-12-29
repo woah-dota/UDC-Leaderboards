@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Undecided Leaderboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <img src="logo.png" alt="Dota 2" class="logo">
+    <h1>Undecided</h1>
+    <nav>Olongapo</nav>
+    <div class="info">
+      <p>Last Updated: <span id="last">-</span></p>
+      <p>Next Update: <span id="next">-</span></p>
+      <p id="status" role="status"></p>
+    </div>
+    <div class="buttons">
+      <button id="shuffle">Shuffle 5v5</button>
+      <button id="refresh">Refresh ranks</button>
+    </div>
+    <div id="teams" aria-live="polite"></div>
+    <table>
+      <thead><tr><th>Division<br>Rank</th><th>Player</th></tr></thead>
+      <tbody id="body"></tbody>
+    </table>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
