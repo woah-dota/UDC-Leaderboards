@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dota 2 UDC Leaderboards</title>
+  <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Inter:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <div id="orbit">
+      <button id="core" type="button" aria-expanded="false" aria-label="Show war buttons"><img src="emblem.png" alt="UD emblem" class="logo"></button>
+      <button type="button" class="war planet" data-days="30" style="--a:0deg">Month Wars</button>
+      <button type="button" class="war planet" data-days="365" style="--a:120deg">Year Wars</button>
+      <button type="button" class="war planet" data-days="" style="--a:240deg">All Time</button>
+    </div>
+    <p class="hint">Tap the logo</p>
+    <h1>Dota 2 UDC Leaderboards</h1>
+    <p class="region">Olongapo</p>
+    <p id="result" role="status"></p>
+    
+    
+    
+    
+    
+  <section id="home">
+      <div class="buttons">
+      <button id="choose" class="uv-btn" type="button" aria-expanded="false">Who is playing</button><button id="shuffle" class="uv-btn" type="button">Shuffle 5v5</button><button id="copy" class="uv-btn" type="button">Copy teams</button></div>
+      <div id="picker" hidden>
+      <div class="buttons"><button id="all" class="uv-btn" type="button">Select all</button><button id="none" class="uv-btn" type="button">Clear</button></div>
+      <div id="chips"></div>
+    </div>
+      <div id="teams" aria-live="polite"></div>
+    
+      <div class="info">
+      <p>Last Updated: <span id="last">-</span></p>
+      <p>Next Update: <span id="next">-</span></p>
+      <p id="status" role="status"></p>
+    </div>
+      <div class="buttons"><button id="refresh" class="uv-btn" type="button">Refresh ranks</button></div>
+      <table>
+      <thead><tr><th>Division<br>Rank</th><th>Player</th></tr></thead>
+      <tbody id="body"></tbody>
+    </table>
+    </section>
+  </main>
+  <dialog id="popup">
+    <button id="close" type="button" class="uv-btn">Close</button>
+    <div id="stats"></div>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
