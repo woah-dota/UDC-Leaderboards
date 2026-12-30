@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Undecided Leaderboard</title>
+  <title>Dota 2 UDC Leaderboards</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main>
-    <img src="logo.png" alt="Dota 2" class="logo">
-    <h1>Undecided</h1>
+    <img src="emblem.png" alt="UD emblem" class="logo">
+    <h1>Dota 2 UDC Leaderboards</h1>
     <nav>Olongapo</nav>
     <div class="info">
       <p>Last Updated: <span id="last">-</span></p>
@@ -17,9 +17,16 @@
       <p id="status" role="status"></p>
     </div>
     <div class="buttons">
-      <button id="shuffle">Shuffle 5v5</button>
-      <button id="refresh">Refresh ranks</button>
+      <button id="choose" class="button-85" type="button" aria-expanded="false">Who is playing</button>
+      <button id="shuffle" class="button-85" type="button">Shuffle 5v5</button>
+      <button id="copy" class="button-85" type="button">Copy teams</button>
+      <button id="refresh" class="button-85" type="button">Refresh ranks</button>
     </div>
+    <div id="picker" hidden>
+      <div class="buttons"><button id="all" class="button-85" type="button">Select all</button><button id="none" class="button-85" type="button">Clear</button></div>
+      <div id="chips"></div>
+    </div>
+    <p id="result" role="status"></p>
     <div id="teams" aria-live="polite"></div>
     <table>
       <thead><tr><th>Division<br>Rank</th><th>Player</th></tr></thead>
